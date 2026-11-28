@@ -7,10 +7,11 @@ public class Staff extends User {
     private String employeeId;
     private UserRole userRole;
 
-    public Staff(int userId, String firstName, String lastName, String email, String username, String password, String address)  {
-        super(userId, firstName, lastName, email, username,  password);
+    public Staff(int userId, String firstName, String lastName, String email, String username, String password, String employeeId) {
+        super(userId, firstName, lastName, email, username, password);
+        this.employeeId = employeeId;
         this.userRole = UserRole.STAFF;
-    }
+}
 
     public String getEmployeeId() {
         return employeeId;
